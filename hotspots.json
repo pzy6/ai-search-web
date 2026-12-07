@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T07:45:12.122106",
+    "generated_at": "2026-12-07T14:58:43.731389",
     "total": 20,
     "sources": [
       "bilibili"
@@ -9,32 +9,42 @@
   },
   "nodes": [
     {
-      "id": "hot_d2eeafa8",
-      "name": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-      "cat": "tech",
-      "hot": 8664867,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1FR1azREux",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
       "id": "hot_0899dd65",
       "name": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
       "cat": "arts",
-      "hot": 4157500,
+      "hot": 4373110,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
       "category_name": "艺术",
       "is_hot": true
     },
     {
+      "id": "hot_8ddb2b94",
+      "name": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
+      "cat": "tech",
+      "hot": 4282831,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1Trksz6E3D",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
       "id": "hot_f0207606",
       "name": "非凡之爱，但是人人都献出一点爱",
       "cat": "tech",
-      "hot": 4105723,
+      "hot": 4234518,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1tRkyzaEgi",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_3b543ed0",
+      "name": "《G T A : 上 海》",
+      "cat": "tech",
+      "hot": 3922565,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1VwkYzuEnY",
       "category_name": "科技",
       "is_hot": true
     },
@@ -42,29 +52,9 @@
       "id": "hot_33ba853f",
       "name": "《原神》7.3版本PV：「她所眷爱的世界」",
       "cat": "tech",
-      "hot": 3759783,
+      "hot": 3804668,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_8ddb2b94",
-      "name": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
-      "cat": "tech",
-      "hot": 3689273,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1Trksz6E3D",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_0a909684",
-      "name": "用抽纸盒做的遥控船，把自己逗乐了",
-      "cat": "tech",
-      "hot": 3513810,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1GEkrz8EJo",
       "category_name": "科技",
       "is_hot": true
     },
@@ -72,107 +62,87 @@
       "id": "hot_c81bf4d3",
       "name": "网络热传生物鉴定 第66期",
       "cat": "science",
-      "hot": 2602725,
+      "hot": 3118604,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1sF1rzWERJ",
       "category_name": "科学",
       "is_hot": true
     },
     {
-      "id": "hot_b2771223",
-      "name": "【婚礼TV】不是！你真的懂结婚吗？？？",
-      "cat": "tech",
-      "hot": 2467841,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1nbkWzfEZ9",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_9c75119c",
-      "name": "买瓜剧组的日常",
-      "cat": "tech",
-      "hot": 2437398,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1czkzzMEip",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
       "id": "hot_ce227dc1",
       "name": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
       "cat": "tech",
-      "hot": 2418400,
+      "hot": 2584310,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
       "category_name": "科技",
       "is_hot": true
     },
     {
+      "id": "hot_55fa93b6",
+      "name": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+      "cat": "arts",
+      "hot": 2573636,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+      "category_name": "艺术",
+      "is_hot": true
+    },
+    {
       "id": "hot_955ed927",
       "name": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
       "cat": "tech",
-      "hot": 2386188,
+      "hot": 2486613,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_41a6b966",
-      "name": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
-      "cat": "arts",
-      "hot": 2345884,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1XTk2zGEL3",
-      "category_name": "艺术",
-      "is_hot": true
-    },
-    {
-      "id": "hot_f74a394c",
-      "name": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
-      "cat": "arts",
-      "hot": 1897406,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
-      "category_name": "艺术",
-      "is_hot": true
-    },
-    {
       "id": "hot_b369e94b",
       "name": "第八集 | 🐧德穆兰：“根本就没有这种性转！”🐧",
       "cat": "tech",
-      "hot": 1877084,
+      "hot": 2051739,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1KykszBEoc",
       "category_name": "科技",
       "is_hot": true
     },
     {
+      "id": "hot_3a101908",
+      "name": "【AI娘在大学】5~8集合集篇",
+      "cat": "tech",
+      "hot": 1987793,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1yokhzXEdz",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_f74a394c",
+      "name": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+      "cat": "arts",
+      "hot": 1986882,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
+      "category_name": "艺术",
+      "is_hot": true
+    },
+    {
       "id": "hot_b6fb105a",
       "name": "我去了趟琉球，怎么到处都是汉字啊？？",
       "cat": "humanities",
-      "hot": 1852094,
+      "hot": 1972289,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
       "category_name": "人文",
       "is_hot": true
     },
     {
-      "id": "hot_b8792529",
-      "name": "第一次来俄罗斯，被陌生人邀请去家里住？",
-      "cat": "tech",
-      "hot": 1777220,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1TCkszuECs",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
       "id": "hot_25f1979a",
       "name": "我确实拿这卡没办法【水无月菌】",
       "cat": "tech",
-      "hot": 1725943,
+      "hot": 1880771,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV156kYzVEqB",
       "category_name": "科技",
@@ -182,7 +152,7 @@
       "id": "hot_7054eb71",
       "name": "上线就送十连抽",
       "cat": "tech",
-      "hot": 1671204,
+      "hot": 1793867,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1gLkWzzETx",
       "category_name": "科技",
@@ -192,17 +162,47 @@
       "id": "hot_462f3f2d",
       "name": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
       "cat": "lifestyle",
-      "hot": 1418288,
+      "hot": 1468178,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1hjkxz1E4x",
       "category_name": "生活",
       "is_hot": true
     },
     {
+      "id": "hot_b79079fd",
+      "name": "喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
+      "cat": "lifestyle",
+      "hot": 1099718,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1VykYz6ETq",
+      "category_name": "生活",
+      "is_hot": true
+    },
+    {
+      "id": "hot_c5e3da3a",
+      "name": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
+      "cat": "tech",
+      "hot": 848224,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1vHCMzGE8P",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_28e80da0",
+      "name": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
+      "cat": "tech",
+      "hot": 784948,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1gukYzeEaa",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
       "id": "hot_a209679f",
       "name": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
       "cat": "tech",
-      "hot": 691183,
+      "hot": 764858,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1gYkpzME33",
       "category_name": "科技",
