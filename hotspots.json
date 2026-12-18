@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T10:26:37.929832",
+    "generated_at": "2026-12-18T16:04:36.890113",
     "total": 20,
     "sources": [
       "bilibili"
@@ -9,32 +9,22 @@
   },
   "nodes": [
     {
-      "id": "hot_714ff677",
-      "name": "《卫青传》实机首曝宣传片",
-      "cat": "tech",
-      "hot": 5800652,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV11sCRzdEA2",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_adf190bb",
-      "name": "你管这叫观赏鱼???",
-      "cat": "tech",
-      "hot": 4101311,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1aWUAzPEc2",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
       "id": "hot_6de17b14",
       "name": "“起初人们以为只是一场普通的雪...”",
       "cat": "tech",
-      "hot": 3693220,
+      "hot": 4148385,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_e3fffac0",
+      "name": "点击看我的回应。",
+      "cat": "tech",
+      "hot": 3452604,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1zYCXzkEX9",
       "category_name": "科技",
       "is_hot": true
     },
@@ -42,77 +32,77 @@
       "id": "hot_3431d191",
       "name": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
       "cat": "lifestyle",
-      "hot": 3283881,
+      "hot": 3401898,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
       "category_name": "生活",
       "is_hot": true
     },
     {
-      "id": "hot_e3fffac0",
-      "name": "点击看我的回应。",
-      "cat": "tech",
-      "hot": 3180505,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1zYCXzkEX9",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_c1633eca",
-      "name": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-      "cat": "lifestyle",
-      "hot": 2900660,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
-      "category_name": "生活",
-      "is_hot": true
-    },
-    {
-      "id": "hot_b7b9efa2",
-      "name": "《复联5》无剧透点评！哈哈！",
-      "cat": "tech",
-      "hot": 2835651,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
       "id": "hot_aa6c4379",
       "name": "大牙 || 27考研政治——分析题抄材料教程！",
       "cat": "education",
-      "hot": 2764884,
+      "hot": 3390299,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
       "category_name": "教育",
       "is_hot": true
     },
     {
+      "id": "hot_c1633eca",
+      "name": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "cat": "lifestyle",
+      "hot": 3051384,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
+      "category_name": "生活",
+      "is_hot": true
+    },
+    {
       "id": "hot_a18a6044",
       "name": "毁灭博士喝大了！非得跟他们打",
       "cat": "education",
-      "hot": 2678337,
+      "hot": 2962009,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
       "category_name": "教育",
       "is_hot": true
     },
     {
-      "id": "hot_d04759ac",
-      "name": "新 宿 决 战 E01",
-      "cat": "lifestyle",
-      "hot": 2239215,
+      "id": "hot_b7b9efa2",
+      "name": "《复联5》无剧透点评！哈哈！",
+      "cat": "tech",
+      "hot": 2891352,
       "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
-      "category_name": "生活",
+      "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_83d57c3a",
+      "name": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "cat": "tech",
+      "hot": 2533393,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_bc431055",
+      "name": "《我家闹人了》",
+      "cat": "tech",
+      "hot": 2528098,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+      "category_name": "科技",
       "is_hot": true
     },
     {
       "id": "hot_569d309e",
       "name": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
       "cat": "tech",
-      "hot": 2111084,
+      "hot": 2294706,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1yfUwznEG2",
       "category_name": "科技",
@@ -122,19 +112,9 @@
       "id": "hot_d1f01e76",
       "name": "本期规则：一人只能说一个字！！！",
       "cat": "tech",
-      "hot": 1972615,
+      "hot": 2075006,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1eBUPzCEfz",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_aa5a16e4",
-      "name": "我高先生一尺身，先生高我一昆仑",
-      "cat": "tech",
-      "hot": 1758861,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
       "category_name": "科技",
       "is_hot": true
     },
@@ -142,9 +122,19 @@
       "id": "hot_7f572145",
       "name": "蜈 ！蚣 ！船 ！！！",
       "cat": "tech",
-      "hot": 1748537,
+      "hot": 2073224,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1DAmDzFEtQ",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_aa5a16e4",
+      "name": "我高先生一尺身，先生高我一昆仑",
+      "cat": "tech",
+      "hot": 1880020,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
       "category_name": "科技",
       "is_hot": true
     },
@@ -152,19 +142,9 @@
       "id": "hot_d34131c1",
       "name": "须鲸：独属此生此世的奇观",
       "cat": "tech",
-      "hot": 1486923,
+      "hot": 1584312,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_ff907241",
-      "name": "齐 天 大 圣【astra6.3＋kling4.5】",
-      "cat": "tech",
-      "hot": 1363774,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1E5UTzoEoC",
       "category_name": "科技",
       "is_hot": true
     },
@@ -172,19 +152,29 @@
       "id": "hot_5ac501fd",
       "name": "我 要 打 响 指 了！",
       "cat": "tech",
-      "hot": 1359688,
+      "hot": 1463261,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1uymUzWE3f",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_de232f73",
-      "name": "💲如果有一天我变得很有钱...💲",
+      "id": "hot_2926c63a",
+      "name": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
       "cat": "tech",
-      "hot": 1039871,
+      "hot": 1428310,
       "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1vSCRzzEvg",
+      "url": "https://www.bilibili.com/video/BV14KmUzJE8v",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_5c0f2c00",
+      "name": "齐 天 大 圣【AI MV大赛】",
+      "cat": "tech",
+      "hot": 1400667,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1E5UTzoEoC",
       "category_name": "科技",
       "is_hot": true
     },
@@ -192,9 +182,19 @@
       "id": "hot_c64fc6b7",
       "name": "谁给黑粉说我死了的",
       "cat": "tech",
-      "hot": 975133,
+      "hot": 1167103,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1fcmfzYEoR",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_a5503c2b",
+      "name": "这一锅130斤肉、80公斤胡萝卜、75公斤大米的抓饭，就是团结的味道吧！",
+      "cat": "tech",
+      "hot": 911943,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1EemRzsEKr",
       "category_name": "科技",
       "is_hot": true
     },
@@ -202,7 +202,7 @@
       "id": "hot_a84465c0",
       "name": "Roblox 可怕故事，霍布",
       "cat": "tech",
-      "hot": 719275,
+      "hot": 859153,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1vmmmzaEtm",
       "category_name": "科技",
