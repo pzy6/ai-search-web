@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T05:35:08.992210",
+    "generated_at": "2026-12-26T10:53:49.567614",
     "total": 20,
     "sources": [
       "bilibili"
@@ -12,47 +12,27 @@
       "id": "hot_eaaa4a4b",
       "name": "微光原创寓言·古埃及系列｜替法老疼的人",
       "cat": "tech",
-      "hot": 14266156,
+      "hot": 15535934,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_11dd951d",
-      "name": "根本没有这样的复联😭【复联5平行宇宙】",
-      "cat": "science",
-      "hot": 6237128,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1pgUrztETz",
-      "category_name": "科学",
-      "is_hot": true
-    },
-    {
       "id": "hot_f5ff96f4",
       "name": "《猫咪代码开源》",
       "cat": "tech",
-      "hot": 5548899,
+      "hot": 5863082,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_e779a2fb",
-      "name": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-      "cat": "arts",
-      "hot": 4889404,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-      "category_name": "艺术",
-      "is_hot": true
-    },
-    {
       "id": "hot_21509218",
       "name": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
       "cat": "tech",
-      "hot": 4131697,
+      "hot": 4575349,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
       "category_name": "科技",
@@ -62,7 +42,7 @@
       "id": "hot_ebe4f9c1",
       "name": "沈腾·斯内普与魁地奇比赛",
       "cat": "tech",
-      "hot": 3941572,
+      "hot": 4429370,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
       "category_name": "科技",
@@ -72,19 +52,9 @@
       "id": "hot_c460065d",
       "name": "群像的背后是更伟大的群像。",
       "cat": "tech",
-      "hot": 3756329,
+      "hot": 3913768,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1u7UQzYEuc",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_99de7dca",
-      "name": "这个技艺不能失手，会它的只剩一个70岁老人",
-      "cat": "tech",
-      "hot": 2695139,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
       "category_name": "科技",
       "is_hot": true
     },
@@ -92,29 +62,9 @@
       "id": "hot_f849392c",
       "name": "复联五观后感",
       "cat": "tech",
-      "hot": 2673343,
+      "hot": 2789465,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1EnUXzJEnn",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_ead45296",
-      "name": "「玲珑心愿」特别纪念PV",
-      "cat": "tech",
-      "hot": 2515493,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_cbe12600",
-      "name": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "cat": "tech",
-      "hot": 2460737,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
       "category_name": "科技",
       "is_hot": true
     },
@@ -122,19 +72,39 @@
       "id": "hot_bd8562a1",
       "name": "2027春晚小品《心病》- 烂梗篇",
       "cat": "lifestyle",
-      "hot": 2384438,
+      "hot": 2616140,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
       "category_name": "生活",
       "is_hot": true
     },
     {
+      "id": "hot_cbe12600",
+      "name": "搞政变为什么不能砍预算？【奇葩小国54】",
+      "cat": "tech",
+      "hot": 2591564,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
       "id": "hot_2a4226cf",
       "name": "消失这么久我去复活仓鼠店了",
       "cat": "tech",
-      "hot": 2339552,
+      "hot": 2526389,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_ead45296",
+      "name": "「玲珑心愿」特别纪念PV",
+      "cat": "tech",
+      "hot": 2525849,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
       "category_name": "科技",
       "is_hot": true
     },
@@ -142,7 +112,7 @@
       "id": "hot_925e55c5",
       "name": "《反向入侵》第一集",
       "cat": "tech",
-      "hot": 2250093,
+      "hot": 2339353,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1HQUrzbENj",
       "category_name": "科技",
@@ -152,19 +122,9 @@
       "id": "hot_79e55fa7",
       "name": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
       "cat": "tech",
-      "hot": 2225042,
+      "hot": 2325747,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV12PUCzuE8C",
-      "category_name": "科技",
-      "is_hot": true
-    },
-    {
-      "id": "hot_54956ef2",
-      "name": "跑吧做题王，别被命运找到",
-      "cat": "tech",
-      "hot": 1853062,
-      "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1U5UQzeE18",
       "category_name": "科技",
       "is_hot": true
     },
@@ -172,29 +132,39 @@
       "id": "hot_9dd445e8",
       "name": "树 ？！",
       "cat": "tech",
-      "hot": 1805109,
+      "hot": 2040074,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_26e919c4",
-      "name": "也就是说...",
+      "id": "hot_54956ef2",
+      "name": "跑吧做题王，别被命运找到",
       "cat": "tech",
-      "hot": 1491987,
+      "hot": 2021255,
       "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
+      "url": "https://www.bilibili.com/video/BV1U5UQzeE18",
       "category_name": "科技",
       "is_hot": true
     },
     {
-      "id": "hot_50ff96e1",
-      "name": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-      "cat": "tech",
-      "hot": 1437127,
+      "id": "hot_78e5e9b9",
+      "name": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "cat": "lifestyle",
+      "hot": 1913154,
       "source": "bilibili",
-      "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
+      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "category_name": "生活",
+      "is_hot": true
+    },
+    {
+      "id": "hot_26e919c4",
+      "name": "也就是说...",
+      "cat": "tech",
+      "hot": 1675092,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
       "category_name": "科技",
       "is_hot": true
     },
@@ -202,10 +172,40 @@
       "id": "hot_8bde5189",
       "name": "“祖国会记得我们，亲人会感激我们！\"",
       "cat": "tech",
-      "hot": 1213460,
+      "hot": 1490589,
       "source": "bilibili",
       "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
       "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_1dfa0b0f",
+      "name": "“能不能喊我们几个一声爷们”",
+      "cat": "tech",
+      "hot": 1156200,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1B6SxzyEqi",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_c81d7b22",
+      "name": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "cat": "tech",
+      "hot": 1072165,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "category_name": "科技",
+      "is_hot": true
+    },
+    {
+      "id": "hot_5303b4a2",
+      "name": "【特效向】新宿·终鸡之战",
+      "cat": "lifestyle",
+      "hot": 871399,
+      "source": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
+      "category_name": "生活",
       "is_hot": true
     }
   ]
